@@ -1,0 +1,5 @@
+{
+  "name": "26-Microservices Architecture Explorer",
+  "description": "An interactive educational guide exploring the concepts, benefits, and trade-offs of Microservices vs. Monolithic architecture.",
+  "requestFramePermissions": []
+}
